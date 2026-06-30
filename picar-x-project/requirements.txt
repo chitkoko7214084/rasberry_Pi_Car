@@ -1,0 +1,18 @@
+# Core PiCar-X / Robot HAT libraries (SunFounder)
+picar-x
+robot-hat
+
+# Computer vision
+opencv-python
+mediapipe
+numpy
+
+# Voice (Speech-to-Text / Text-to-Speech)
+SpeechRecognition
+pyaudio
+pyttsx3
+
+# LLM / AI integration
+openai
+requests
+python-dotenv
